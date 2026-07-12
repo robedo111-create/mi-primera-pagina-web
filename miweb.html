@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi primera página web</title>
+    
+    <!-- ======== ESTILOS CSS ======== -->
+    <style>
+        /* Estilo general del cuerpo */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Contenedor principal tipo tarjeta */
+        .container {
+            max-width: 800px;
+            background: white;
+            padding: 40px;
+            border-radius: 25px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            margin: 20px;
+        }
+
+        /* Títulos */
+        h1 {
+            color: #764ba2;
+            font-size: 2.5em;
+            margin-bottom: 5px;
+            text-align: center;
+        }
+
+        h2 {
+            color: #667eea;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 8px;
+            margin-top: 30px;
+        }
+
+        /* Enlaces */
+        a {
+            color: #764ba2;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:hover {
+            text-decoration: underline;
+            color: #667eea;
+        }
+
+        /* Listas */
+        ul, ol {
+            padding-left: 30px;
+            line-height: 1.8;
+        }
+
+        /* Tablas */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+        }
+
+        th {
+            background: #667eea;
+            color: white;
+            padding: 12px;
+            text-align: center;
+        }
+
+        td {
+            padding: 10px;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+        }
+
+        tr:nth-child(even) {
+            background: #f9f9f9;
+        }
+
+        tr:hover {
+            background: #f1f1f1;
+        }
+
+        /* Imagen de perrito */
+        .perrito-img {
+            width: 100%;
+            max-width: 400px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            display: block;
+            margin: 10px auto;
+            transition: transform 0.3s;
+        }
+
+        .perrito-img:hover {
+            transform: scale(1.02);
+        }
+
+        /* Formulario */
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 5px 0 15px 0;
+            border: 2px solid #ddd;
+            border-radius: 10px;
+            font-size: 16px;
+            box-sizing: border-box;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            border-color: #667eea;
+            outline: none;
+            box-shadow: 0 0 8px rgba(102, 126, 234, 0.3);
+        }
+
+        button {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 30px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s;
+            width: 100%;
+        }
+
+        button:hover {
+            transform: scale(1.02);
+            box-shadow: 0 8px 25px rgba(118, 75, 162, 0.4);
+        }
+
+        /* Mensaje de agradecimiento (JS) */
+        #mensajeGracias {
+            background: #d4edda;
+            color: #155724;
+            border: 2px solid #c3e6cb;
+            border-radius: 15px;
+            padding: 15px;
+            margin-top: 20px;
+            display: none;
+            text-align: center;
+            font-size: 18px;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+            h1 {
+                font-size: 1.8em;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- ======== CONTENIDO ======== -->
+<div class="container">
+
+    <h1>🎉 ¡Hola, Robedo!</h1>
+    <p style="text-align: center; font-size: 18px; color: #555;">
+        Esta es mi primera página web creada con Notepad++.
+    </p>
+
+    <p style="text-align: center; font-size: 18px;">
+        <strong>¡Estoy aprendiendo HTML!</strong> Y me está <em>gustando mucho</em>.
+    </p>
+
+    <p style="text-align: center; font-size: 18px;">
+        Visita mi red social favorita: 
+        <a href="https://www.tiktok.com/@robedo" target="_blank">TikTok</a>
+    </p>
+
+    <!-- MIS COSAS FAVORITAS -->
+    <h2>Mis cosas favoritas</h2>
+    <ul>
+        <li>🎮 Videojuegos</li>
+        <li>🎵 Música</li>
+        <li>🎉 Fiestas</li>
+        <li>☕ Café</li>
+        <li>🍕 Pizza</li>
+    </ul>
+
+    <!-- TOP 3 JUEGOS -->
+    <h2>🏆 Top 3 de juegos que quiero jugar</h2>
+    <ol>
+        <li>Elden Ring</li>
+        <li>The Legend of Zelda</li>
+        <li>Cyberpunk 2077</li>
+    </ol>
+
+    <!-- TABLA DE HORARIO -->
+    <h2>📅 Mi horario</h2>
+    <table>
+        <tr>
+            <th>Hora</th>
+            <th>Jueves</th>
+            <th>Viernes</th>
+        </tr>
+        <tr>
+            <td>9:00 AM</td>
+            <td>Hacer ejercicio</td>
+            <td>Tomar el transporte</td>
+        </tr>
+        <tr>
+            <td>4:00 PM</td>
+            <td>Siesta</td>
+            <td>Hacer tarea</td>
+        </tr>
+        <tr>
+            <td>10:00 PM</td>
+            <td>Cenar</td>
+            <td>Dormir hasta tarde</td>
+        </tr>
+    </table>
+
+    <!-- PERRITO ALEATORIO -->
+    <h2>🐶 ¡Un perrito aleatorio!</h2>
+    <div id="perrito">
+        <p style="text-align: center;">Cargando un perrito... 🐕</p>
+    </div>
+
+    <!-- FORMULARIO -->
+    <h2>📝 Recomiéndame un juego</h2>
+    <form id="formRecomendacion">
+        <label for="nombre">Tu nombre:</label>
+        <input type="text" id="nombre" placeholder="Escribe tu nombre" required>
+
+        <label for="juego">Nombre del juego:</label>
+        <input type="text" id="juego" placeholder="¿Cuál me recomiendas?" required>
+
+        <label for="genero">Género del juego:</label>
+        <select id="genero">
+            <option value="Acción">Acción</option>
+            <option value="Aventura">Aventura</option>
+            <option value="RPG">RPG</option>
+            <option value="Deportes">Deportes</option>
+            <option value="Terror">Terror</option>
+        </select>
+
+        <label>¿Ya lo jugaste?</label><br>
+        <input type="radio" name="jugado" value="Sí"> Sí
+        <input type="radio" name="jugado" value="No" checked> No
+        <br><br>
+
+        <label for="comentario">¿Por qué me lo recomiendas?</label>
+        <textarea id="comentario" rows="3" placeholder="Escribe tu opinión..."></textarea>
+
+        <button type="submit">🚀 Enviar recomendación</button>
+    </form>
+
+    <!-- Mensaje de agradecimiento (aparece con JavaScript) -->
+    <div id="mensajeGracias">
+        ✅ ¡Gracias por tu recomendación! 🎉
+    </div>
+
+</div>
+
+<!-- ======== JAVASCRIPT ======== -->
+
+<!-- 1. PERROS (API) -->
+<script>
+    fetch('https://dog.ceo/api/breeds/image/random')
+        .then(response => response.json())
+        .then(data => {
+            document.getElementById('perrito').innerHTML = `
+                <img src="${data.message}" alt="Perrito lindo" class="perrito-img">
+                <p style="text-align: center; font-style: italic; color: #555;">¡Qué lindo es! 😍</p>
+            `;
+        })
+        .catch(error => {
+            document.getElementById('perrito').innerHTML = '<p style="text-align: center; color: red;">❌ No se pudo cargar el perrito. ¡Intenta de nuevo!</p>';
+        });
+</script>
+
+<!-- 2. FORMULARIO (Interactividad) -->
+<script>
+    document.getElementById('formRecomendacion').addEventListener('submit', function(event) {
+        event.preventDefault();  // Evita que la página se recargue
+
+        // Obtener valores del formulario
+        const nombre = document.getElementById('nombre').value;
+        const juego = document.getElementById('juego').value;
+        const genero = document.getElementById('genero').value;
+        const jugado = document.querySelector('input[name="jugado"]:checked').value;
+        const comentario = document.getElementById('comentario').value || 'Sin comentarios';
+
+        // Mostrar el mensaje de agradecimiento con los datos
+        const mensajeDiv = document.getElementById('mensajeGracias');
+        mensajeDiv.innerHTML = `
+            ✅ ¡Gracias por tu recomendación, <strong>${nombre}</strong>! 🎉<br>
+            📝 Recomendaste: <strong>${juego}</strong> (${genero})<br>
+            🎮 ¿Ya lo jugaste? <strong>${jugado}</strong><br>
+            💬 Comentario: "${comentario}"<br><br>
+            <span style="font-size: 14px; color: #666;">¡Lo jugaré pronto! 🚀</span>
+        `;
+        mensajeDiv.style.display = 'block';
+
+        // Opcional: Limpiar el formulario
+        document.getElementById('formRecomendacion').reset();
+
+        // Opcional: Desaparecer el mensaje después de 10 segundos
+        setTimeout(() => {
+            mensajeDiv.style.display = 'none';
+        }, 10000);
+    });
+</script>
+
+</body>
+</html>
